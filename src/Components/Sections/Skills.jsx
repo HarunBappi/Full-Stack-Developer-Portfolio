@@ -37,7 +37,7 @@ const Skills = () => {
   //   Get Level Color
   const getLevelColor = (level) => {
     const colors = {
-      Expert: "text-[#8DFF69] bg-[#8DFF69]/20 border-[#8DFF69]/30",
+      Expert: "text-emerald-600 bg-emerald-500/10 border-emerald-500/30 dark:text-[#8DFF69] dark:bg-[#8DFF69]/20 dark:border-[#8DFF69]/30",
       Advanced: "text-cyan-400 bg-cyan-500/20 border-cyan-500/30",
       Intermediate: "text-emerald-400 bg-emerald-500/20 border-emerald-500/30",
     };
@@ -54,15 +54,15 @@ const Skills = () => {
         <FadeIn delay={100}>
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
-              <Sparkles className="w-4 h-4 text-primary" />
-              <span className="text-sm font-medium text-primary">
+              <Sparkles className="w-4 h-4 text-black dark:text-primary" />
+              <span className="text-sm font-medium text-black dark:text-primary">
                 My Experties
               </span>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-normal text-white mb-4">
+            <h2 className="text-4xl lg:text-5xl font-normal text-black dark:text-white mb-4">
               Skill & Technologies
             </h2>
-            <p className="text-xl text-white/60 max-w-2xl mx-auto">
+            <p className="text-xl text-black/70 dark:text-white/70 max-w-2xl mx-auto">
               A Comprehensive overview of my Technical skills and proficiency
               levels.
             </p>
@@ -73,10 +73,10 @@ const Skills = () => {
           {Object.entries(skillCategories).map(
             ([category, categorySkills], categoryindex) => (
               <FadeIn key={category} delay={categoryindex * 100}>
-                <div className="relative bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300 group">
-                  <div className="flex items-center gap-3 mb-6 pb-4 border-b border-white/10">
+                <div className="relative bg-white/5 border border-primary/30 dark:border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300 group">
+                  <div className="flex items-center gap-3 mb-6 pb-4 border-b border-primary/30 dark:border-white/10">
                     <div className="w-1 h-8 bg-linear-to-b from-primary/30 to-primary/10 rounded-full"></div>
-                    <h3 className="text-xl font-medium text-white">
+                    <h3 className="text-xl font-medium text-black dark:text-white">
                       {category}
                     </h3>
                   </div>
@@ -90,13 +90,13 @@ const Skills = () => {
                           <div className="flex items-center justify-between">
                             <div className="flex items-center gap-3">
                               <div className="p-2 bg-white/5 rounded-lg">
-                                <IconComponent className="w-4 h-4 text-primary"></IconComponent>
+                                <IconComponent className="w-4 h-4 text-black dark:text-primary"></IconComponent>
                               </div>
                               <div>
-                                <div className="text-sm font-medium text-white">
+                                <div className="text-sm font-medium text-black dark:text-white">
                                   {skill.name}
                                 </div>
-                                <div className="text-xs text-white/50">
+                                <div className="text-xs text-black/50 dark:text-white/50">
                                   {skill.experience}
                                 </div>
                               </div>
