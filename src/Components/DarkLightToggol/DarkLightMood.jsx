@@ -18,11 +18,11 @@ const DarkLightMood = () => {
   return (
     <div>
       <button
-        className="relative w-16 h-8 flex items-center p-1 mb-5 bg-gray-300 dark:bg-gray-700 rounded-full transition"
+        className="relative w-16 h-8 flex items-center p-1 bg-primary/50 dark:bg-gray-700 rounded-full transition "
         onClick={() => setDarkMood((prev) => !prev)}
       >
         {/* Circle */}
-        <div className={`w-6 h-6 bgwhite rounded-full shadow-md transition-transform flex items-center justify-center ${darkMood ? 'translate-x-8' : "translate-x-0"}`}>
+        <div className={`w-6 h-6  rounded-full shadow-md transition-transform flex items-center justify-center ${darkMood ? 'translate-x-8' : "translate-x-0"}`}>
             {darkMood ? (
           <Sun className="w-4 h-4"></Sun>
         ) : (

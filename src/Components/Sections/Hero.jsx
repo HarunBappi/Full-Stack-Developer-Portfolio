@@ -78,10 +78,16 @@ const Hero = () => {
                 </div>
                 {/* Image Container */}
                 <div className="bg-black relative rounded-2xl overflow-hidden m-px h-[calc(100%-2px)]">
+                  
                   <img
-                    src="/developer.png"
+                    src="/light-banner.png"
                     alt="Developer at Work"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover dark:hidden"
+                  />
+                  <img
+                    src="/extra-2.png"
+                    alt="Developer at Work"
+                    className="w-full h-full object-cover dark:block"
                   />
                 </div>
                 {/* Technology Logos */}
