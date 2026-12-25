@@ -72,13 +72,13 @@ const Projects = () => {
         <FadeIn delay={0}>
           <div className="text-center mb-12">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
-              <Briefcase className="w-4 h-4 text-primary"></Briefcase>
-              <span className="text-sm font-medium text-primary">My Work</span>
+              <Briefcase className="w-4 h-4 text-black dark:text-primary"></Briefcase>
+              <span className="text-sm font-medium text-black dark:text-primary">My Work</span>
             </div>
-            <h2 className="text-4xl lg:text-5xl font-normal text-white mb-4">
+            <h2 className="text-4xl lg:text-5xl font-normal text-black dark:text-white mb-4">
               Featured Projects
             </h2>
-            <p className="text-lg text-white max-w-2xl mx-auto">
+            <p className="text-lg text-black/70 dark:text-white max-w-2xl mx-auto">
               Showcasing my best Work and Achievements.
             </p>
           </div>
@@ -90,7 +90,7 @@ const Projects = () => {
               <button
                 key={category}
                 onClick={() => handleCategoryChange(category)}
-                className={`group relative px-6 py-3 rounded-full font-medium transition-all duration-300 ${activeCategory === category ? "bg-primary/10 border-primary/40 text-white" : "bg-white/5 border-white/10 text-white/60 hover:text-white hover:bg-white/10"}`}
+                className={`group relative px-6 py-3 rounded-full font-medium transition-all duration-300 ${activeCategory === category ? "bg-primary/10 border-primary/40 text-black dark:text-white" : "bg-white/5 border-white/10 text-black/70 dark:text-white/70  hover:text-black dark:hover:text-white hover:bg-primary/10 dark:hover:bg-white/10"}`}
               >
                 <div className="relative flex items-center gap-2">
                   {React.createElement(categoryIcons[category], {
@@ -127,20 +127,20 @@ const Projects = () => {
             {filteredProjects.length > 3 && (
               <>
                 <button
-                  className="flex absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 lg:-translate-x-4 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-white/20 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed z-10"
+                  className="flex absolute left-0 top-1/2 -translate-y-1/2 -translate-x-2 lg:-translate-x-4 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-primary/20 dark:bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-primary/30 dark:hover:bg-white/20 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed z-10"
                   onClick={prevSlide}
                   disabled={currentIndex === 0}
                   aria-label="Previous Projects"
                 >
-                  <ChevronLeft className="w-6 h-6 text-white"></ChevronLeft>
+                  <ChevronLeft className="w-6 h-6 text-black dark:text-white"></ChevronLeft>
                 </button>
                 <button
                   onClick={nextSlide}
                   disabled={currentIndex >= filteredProjects.length - 3}
-                  className="flex absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 lg:translate-x-4 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-white/20 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed z-10"
+                  className="flex absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 lg:translate-x-4 items-center justify-center w-10 h-10 lg:w-12 lg:h-12 bg-primary/20 dark:bg-white/10 backdrop-blur-sm border border-white/20 rounded-full hover:bg-primary/30 dark:hover:bg-white/20 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed z-10"
                   aria-label="Next Projects"
                 >
-                  <ChevronRight className="w-6 h-6 text-white"></ChevronRight>
+                  <ChevronRight className="w-6 h-6 text-black dark:text-white"></ChevronRight>
                 </button>
               </>
             )}
@@ -152,7 +152,7 @@ const Projects = () => {
                 }).map((_, index) => (
                   <button
                     key={index}
-                    className={`transition-all duration-300 rounded-full ${index === currentIndex ? "bg-primary w-6 h-2" : "bg-white/30 w-2 h-2 hover:bg-white/50"}`}
+                    className={`transition-all duration-300 rounded-full ${index === currentIndex ? "bg-black dark:bg-primary w-6 h-2" : "bg-primary/40 dark:bg-white/30 w-2 h-2 hover:bg-white/50"}`}
                     onClick={() => scrollToIndex(index)}
                     aria-label={`Go to Slide ${index + 1}`}
                   ></button>
