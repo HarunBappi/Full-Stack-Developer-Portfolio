@@ -45,7 +45,7 @@ const Navbar = () => {
               <button
                 key={link.id}
                 onClick={() => handleNavClick(link.id)}
-                className={`text-base font-medium transition-all duration-300 ${activeSection === link.id ? "text-primary dark:text-white" : "text-black dark:text-white/70 hover:text-primary dark:hover:text-white"}`}
+                className={`text-xl font-medium transition-all duration-300 ${activeSection === link.id ? "text-primary dark:text-white" : "text-black dark:text-white/70 hover:text-primary dark:hover:text-white"}`}
               >
                 {link.label}
               </button>
@@ -55,7 +55,7 @@ const Navbar = () => {
           <div className="hidden md:flex items-center justify-center gap-2">
             <button
               onClick={() => handleNavClick("contact")}
-              className="px-4 py-2 bg-linear-to-r from-primary/10 via-primary/15 to-primary/20 dark:bg-white text-[#212121] font-medium text-base
+              className="px-4 py-2 bg-linear-to-r from-primary/10 via-primary/15 to-primary/20 dark:bg-white text-[#212121] font-medium text-xl
                  rounded-[17px] border border-primary/20 dark:border-none hover:bg-primary/30 dark:hover:bg-white/90 transition-all duration-300"
             >
               Hire Me
@@ -103,7 +103,7 @@ const Navbar = () => {
           {/* Hire Me button */}
           <button
             onClick={() => handleNavClick("contact")}
-            className="w-full px-7 py-3.5 bg-white text-[#212121] font-medium text-base rounded-[17px] border border-primary hover:bg-white/90 transition-all duration-300 mt-2"
+            className="w-full px-7 py-3.5 bg-white text-[#212121] font-medium text-xl rounded-[17px] border border-primary hover:bg-white/90 transition-all duration-300 mt-2"
           >
             Hire Me
           </button>

@@ -1,18 +1,59 @@
-# React + Vite
+# Harunur Rosid | Full Stack Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my personal developer portfolio! This website showcases my skills, technical expertise, and journey as a Full Stack Developer.
 
-Currently, two official plugins are available:
+🌐 **Live Website:** https://full-stack-developer-portfolio-chi.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Technologies Used
 
-## React Compiler
+- **React.js** – Component-based UI development
+- **JavaScript (ES6+)** – Application logic
+- **Tailwind CSS v4** – Modern and responsive styling
+- **Lucide React** – Icon library
+- **React Hooks** – State and lifecycle management
+- **LocalStorage** – Theme preference persistence
+- **Git & GitHub** – Version control and source code management
+- **Vercel** – Deployment and hosting
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## ✨ Features
 
-Note: This will impact Vite dev & build performances.
+- Responsive navigation bar
+- Dark and Light mode toggle
+- Smooth scrolling navigation
+- Active section detection using a custom ScrollSpy hook
+- Responsive design for desktop and mobile devices
+- Modern UI with gradient styling
+- Interactive navigation menu
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── components/
+├── Hooks/
+├── utilities/
+│   └── constants.js
+└── App.jsx
+```
+
+*Additional project files and components may be included.*
+
+## 🌐 Live Preview
+
+Visit my portfolio:
+
+[Harunur Rosid – Full Stack Developer](https://harunur-rosid-portfolio.vercel.app/)
+
+## 👨‍💻 About Me
+
+I am Harunur Rosid, a Full Stack Developer passionate about building modern, responsive, and user-friendly web applications.
+
+I enjoy learning new technologies, solving problems, and creating meaningful digital experiences.
+
+## 📬 Contact
+
+Feel free to connect with me for collaboration, opportunities, or project discussions.
+
+---
+
+⭐ If you find my work interesting, feel free to explore my projects and connect with me!
