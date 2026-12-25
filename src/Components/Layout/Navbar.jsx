@@ -55,8 +55,8 @@ const Navbar = () => {
           <div className="hidden md:flex items-center justify-center gap-2">
             <button
               onClick={() => handleNavClick("contact")}
-              className="px-4 py-2 bg-white text-[#212121] font-medium text-base
-                 rounded-[17px] border-2 border-primary dark:border-none hover:bg-white/90 transition-all duration-300"
+              className="px-4 py-2 bg-linear-to-r from-primary/10 via-primary/15 to-primary/20 dark:bg-white text-[#212121] font-medium text-base
+                 rounded-[17px] border border-primary/20 dark:border-none hover:bg-primary/30 dark:hover:bg-white/90 transition-all duration-300"
             >
               Hire Me
             </button>
@@ -105,7 +105,7 @@ const Navbar = () => {
             onClick={() => handleNavClick("contact")}
             className="w-full px-7 py-3.5 bg-white text-[#212121] font-medium text-base rounded-[17px] border border-primary hover:bg-white/90 transition-all duration-300 mt-2"
           >
-            Hire Me...
+            Hire Me
           </button>
         </div>
       </div>
