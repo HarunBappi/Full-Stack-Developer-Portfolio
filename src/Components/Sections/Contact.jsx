@@ -99,7 +99,7 @@ const Contact = () => {
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
               <MessagesSquare className="w-4 h-4 text-black dark:text-primary"></MessagesSquare>
-              <span className="text-sm text-black dark:text-primary font-medium tracking-wider uppercase">
+              <span className="text-base text-black dark:text-primary font-medium tracking-wider uppercase">
                 Get In Touch
               </span>
             </div>
@@ -120,7 +120,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="name"
-                    className="block text-sm font-medium text-black dark:text-white/80 mb-2"
+                    className="block text-base font-medium text-black dark:text-white/80 mb-2"
                   >
                     Name
                   </label>
@@ -137,7 +137,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-sm font-medium text-black dark:text-white/80 mb-2"
+                    className="block text-base font-medium text-black dark:text-white/80 mb-2"
                   >
                     Email
                   </label>
@@ -154,7 +154,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="message"
-                    className="block text-sm font-medium text-black dark:text-white/80 mb-2"
+                    className="block text-base font-medium text-black dark:text-white/80 mb-2"
                   >
                     Message
                   </label>
@@ -206,7 +206,7 @@ const Contact = () => {
                       <Mail className="w-6 h-6 text-black dark:text-primary"></Mail>
                     </div>
                     <div className="flex-1">
-                      <p className="text-sm text-black/70 dark:text-white/60 mb-1">Email</p>
+                      <p className="text-base text-black/70 dark:text-white/60 mb-1">Email</p>
                       <a
                         href={`mailto: ${PERSONAL_INFO.email}`}
                         className="text-black/70  dark:text-white hover:text-black dark:hover:text-primary transition-colors font-medium"
@@ -223,7 +223,7 @@ const Contact = () => {
                       <MapPin className="w-6 h-6 text-black dark:text-primary"></MapPin>
                     </div>
                     <div className="flex-1">
-                      <p className="text-sm text-black/70 dark:text-white/60 mb-1">Location</p>
+                      <p className="text-base text-black/70 dark:text-white/60 mb-1">Location</p>
                       <p className="text-black/70 dark:text-white font-medium">
                         {PERSONAL_INFO.location}
                       </p>
@@ -233,7 +233,7 @@ const Contact = () => {
               </div>
             </div>
             <div className="mt-5">
-              <p className="text-sm text-black/70 dark:text-white/60 mb-4">Connetc with Me</p>
+              <p className="text-base text-black/70 dark:text-white/60 mb-4">Connetc with Me</p>
               <div className="flex gap-4">
                 {Object.entries(SOCIAL_LINKS).map(([platform, url]) => {
                   const Icon = socialIcons[platform];

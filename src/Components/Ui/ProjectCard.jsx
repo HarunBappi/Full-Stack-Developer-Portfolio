@@ -50,7 +50,7 @@ const ProjectCard = ({ project }) => {
       <div className="p-6 space-y-4">
         <div>
           <h3 className="text-xl font-semibold text-black/70 dark:text-white mb-2 group-hover:text-black dark:group-hover:text-primary transition-colors duration-300">{title}</h3>
-          <p className="text-black/70 dark:text-white/70 text-sm leading-relaxed line-clamp-2" title={description}>{description}</p>
+          <p className="text-black/70 dark:text-white/70 text-base leading-relaxed line-clamp-2" title={description}>{description}</p>
         </div>
         <div className="flex flex-wrap gap-2">
           {technologist.map((tech, index) => (
@@ -62,7 +62,7 @@ const ProjectCard = ({ project }) => {
         {metrics && (
           <div className="flex items-center gap-2 pt-3 border-t border-primary/40 dark:border-white/10">
             <TrendingUp className="w-4 h-4 text-green-400"></TrendingUp>
-            <p className="text-sm font-medium text-green-400">{metrics}</p>
+            <p className="text-base font-medium text-green-400">{metrics}</p>
           </div>
         )}
       </div>

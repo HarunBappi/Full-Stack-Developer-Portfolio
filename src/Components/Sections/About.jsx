@@ -27,7 +27,7 @@ const About = () => {
                 <FadeIn delay={60}>
                   <div className="inline-flex gap-2.5 items-center px-5 py-2.5 border border-primary/30 bg-primary/10 rounded-full w-fit">
                     <Code2 className="w-4 h-4 text-black dark:text-primary"></Code2>
-                    <span className="text-sm text-black dark:text-primary font-medium">
+                    <span className="text-base text-black dark:text-primary font-medium">
                       Full-Stack Developer
                     </span>
                     <Sparkles className="w-4 h-4 text-black dark:text-primary"></Sparkles>
@@ -59,7 +59,7 @@ const About = () => {
                       <div className="text-3xl font-normal text-black dark:text-white mb-2 font-mono ">
                         {stat.value}
                       </div>
-                      <p className="text-sm text-black/70 dark:text-white/60 leading-snug">
+                      <p className="text-base text-black/70 dark:text-white/60 leading-snug">
                         {stat.label}
                       </p>
                     </div>
@@ -91,7 +91,7 @@ const About = () => {
                         <h3 className="text-lg font-semibold text-black dark:text-white mb-2">
                           Expertise
                         </h3>
-                        <p className="text-sm text-black/70 dark:text-white/70 leading-relaxed">
+                        <p className="text-base text-black/70 dark:text-white/70 leading-relaxed">
                           Specialized in building scalable web applications with
                           modern technologies and practices
                         </p>
@@ -109,7 +109,7 @@ const About = () => {
                     <h3 className="text-xl font-semibold text-black dark:text-white mb-2">
                       Clean Code
                     </h3>
-                    <p className="text-sm text-black/70 dark:text-white/70 leading-relaxed">
+                    <p className="text-base text-black/70 dark:text-white/70 leading-relaxed">
                       Writing Maintainable, well-documented code that scales.
                     </p>
                   </div>
@@ -124,7 +124,7 @@ const About = () => {
                     <h3 className="text-xl font-semibold text-black dark:text-white mb-2">
                       Performance
                     </h3>
-                    <p className="text-sm text-black/70 dark:text-white/70 leading-relaxed">
+                    <p className="text-base text-black/70 dark:text-white/70 leading-relaxed">
                       Optimizing for speed and eficient in every project.
                     </p>
                   </div>
@@ -172,7 +172,7 @@ const About = () => {
                 <h3 className="text-2xl font-normal text-black dark:text-white mb-2">
                   Tech Stack & Expertise
                 </h3>
-                <p className="text-sm text-black/70 dark:text-white/70">
+                <p className="text-base text-black/70 dark:text-white/70">
                   Technologies I work with to build amazing products.
                 </p>
               </div>
@@ -183,7 +183,7 @@ const About = () => {
                     key={index}
                   >
                     <skill.icon className="text-3xl text-black dark:text-primary" />
-                    <div className="text-sm text-black/70 dark:text-white/80 font-medium text-center">{skill.name}</div>
+                    <div className="text-base text-black/70 dark:text-white/80 font-medium text-center">{skill.name}</div>
                     {/* Hover Glow Effect */}
                     <div className="absolute inset-0 bg-linear-to-br from-primary/0 to-primary/0 group-hover:from-primary/10 group-hover:to-primary/10 rounded-2xl transition-all duration-300"></div>
                   </div>

@@ -24,7 +24,7 @@ const Hero = () => {
             <FadeIn delay={0}>
               <div className="inline-flex items-center gap-2.5 px-4.5 py-2.75 mb-8 bg-linear-to-r from-primary/10 via-primary/15 to-primary/20 border border-primary/20 rounded-full">
                 <Star className="w-4 h-4 text-primary dark:text-white fill-primary dark:fill-white"></Star>
-                <span className="text-xs md:text-sm text-black dark:text-white tracking-[1.2px]">
+                <span className="text-xs md:text-base text-black dark:text-white tracking-[1.2px]">
                   {PERSONAL_INFO.title} | Based in {PERSONAL_INFO.location}
                 </span>
               </div>
@@ -61,7 +61,7 @@ const Hero = () => {
                     <div className="text-2xl font-normal text-primary mb-2 font-mono">
                       {stat.value}
                     </div>
-                    <p className="text-sm text-black/70 dark:text-white leading-snug">
+                    <p className="text-base text-black/70 dark:text-white leading-snug">
                       {stat.label}
                     </p>
                   </div>

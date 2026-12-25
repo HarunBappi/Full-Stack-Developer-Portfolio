@@ -25,7 +25,7 @@ const Services = () => {
             <div className="text-center mb-16">
                 <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
                     <Wrench className="w-4 h-4 text-black dark:text-primary"></Wrench>
-                    <span className="text-sm font-medium text-black dark:text-primary tracking-wider uppercase">What I Offer</span>
+                    <span className="text-base font-medium text-black dark:text-primary tracking-wider uppercase">What I Offer</span>
                 </div>
                 <h2 className="text-3xl lg:text-4xl font-normal text-black dark:text-white mb-4 max-w-2xl mx-auto">Built for Innovation. Designed for results.</h2>
                 <p className="text-lg text-black/70 dark:text-white/60 max-w-xl mx-auto">Comprehensive solutions to transform your ideas into exceptional digital experiences.</p>
@@ -65,7 +65,7 @@ const Services = () => {
                             </div>
                             <div className="">
                                 <h3 className="text-lg font-semibold text-black/70 dark:text-white mb-2 group-hover:text-black dark:group-hover:text-primary transition-colors duration-300">{service.title}</h3>
-                                <p className="text-sm text-black/60 dark:text-white/60 leading-relaxed line-clamp-3">{service.description}</p>
+                                <p className="text-base text-black/60 dark:text-white/60 leading-relaxed line-clamp-3">{service.description}</p>
                             </div>
                             <div className="absolute inset-0 bg-linear-to-br from-primary/0 to-primary/0 group-hover:from-primary/5 group-hover:to-primary/5 rounded-2xl transition-all duration-300 pointer-events-none"></div>
                         </div>

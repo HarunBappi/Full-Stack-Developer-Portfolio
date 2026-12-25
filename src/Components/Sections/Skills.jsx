@@ -55,7 +55,7 @@ const Skills = () => {
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
               <Sparkles className="w-4 h-4 text-black dark:text-primary" />
-              <span className="text-sm font-medium text-black dark:text-primary">
+              <span className="text-base font-medium text-black dark:text-primary">
                 My Experties
               </span>
             </div>
@@ -93,7 +93,7 @@ const Skills = () => {
                                 <IconComponent className="w-4 h-4 text-black dark:text-primary"></IconComponent>
                               </div>
                               <div>
-                                <div className="text-sm font-medium text-black dark:text-white">
+                                <div className="text-base font-medium text-black dark:text-white">
                                   {skill.name}
                                 </div>
                                 <div className="text-xs text-black/50 dark:text-white/50">
