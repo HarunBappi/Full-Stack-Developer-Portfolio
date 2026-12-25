@@ -147,7 +147,7 @@ const Contact = () => {
                     name="user_email"
                     value={formData.user_email}
                     onChange={handleChange}
-                    placeholder="Your .email@example.com"
+                    placeholder="Your email@example.com"
                     className="w-full px-4 py-3 bg-white dark:bg-white/5 border border-white/10 rounded-xl text-black dark:text-white placeholder-black/40 dark:placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
                   />
                 </div>
