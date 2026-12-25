@@ -98,15 +98,15 @@ const Contact = () => {
         <FadeIn delay={0}>
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary/10 border border-primary/30 rounded-full mb-6">
-              <MessagesSquare className="w-4 h-4 text-primary"></MessagesSquare>
-              <span className="text-sm text-primary font-medium tracking-wider uppercase">
+              <MessagesSquare className="w-4 h-4 text-black dark:text-primary"></MessagesSquare>
+              <span className="text-sm text-black dark:text-primary font-medium tracking-wider uppercase">
                 Get In Touch
               </span>
             </div>
-            <h2 className="text-4xl lg:text-5xl text-white font-normal mb-4">
+            <h2 className="text-4xl lg:text-5xl text-black dark:text-white font-normal mb-4">
               Let's Work Together
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
+            <p className="text-lg text-black/70 dark:text-white/60 max-w-2xl mx-auto">
               Have a project in mind? Let's discuss how we can bring your ideas
               to life.
             </p>
@@ -115,12 +115,12 @@ const Contact = () => {
 
         <div className="grid md:grid-cols-2 gap-12">
           <FadeIn delay={100}>
-            <div className="bg-white/5 border border-white/10 rounded-2xl p-8">
+            <div className="bg-primary/5 dark:bg-white/5 border border-primary/20 dark:border-white/10 rounded-2xl p-8">
               <form ref={form} onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <label
                     htmlFor="name"
-                    className="block text-sm font-medium text-white/80 mb-2"
+                    className="block text-sm font-medium text-black dark:text-white/80 mb-2"
                   >
                     Name
                   </label>
@@ -131,13 +131,13 @@ const Contact = () => {
                     value={formData.from_name}
                     onChange={handleChange}
                     placeholder="Your Name"
-                    className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
+                    className="w-full px-4 py-3 bg-white dark:bg-white/5 border border-white/10 rounded-xl text-black dark:text-white placeholder-black/40 dark:placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor="email"
-                    className="block text-sm font-medium text-white/80 mb-2"
+                    className="block text-sm font-medium text-black dark:text-white/80 mb-2"
                   >
                     Email
                   </label>
@@ -148,13 +148,13 @@ const Contact = () => {
                     value={formData.user_email}
                     onChange={handleChange}
                     placeholder="Your .email@example.com"
-                    className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
+                    className="w-full px-4 py-3 bg-white dark:bg-white/5 border border-white/10 rounded-xl text-black dark:text-white placeholder-black/40 dark:placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300"
                   />
                 </div>
                 <div>
                   <label
                     htmlFor="message"
-                    className="block text-sm font-medium text-white/80 mb-2"
+                    className="block text-sm font-medium text-black dark:text-white/80 mb-2"
                   >
                     Message
                   </label>
@@ -165,15 +165,15 @@ const Contact = () => {
                     onChange={handleChange}
                     rows={5}
                     placeholder="Tell me about your projects..."
-                    className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300 resize-none"
+                    className="w-full px-4 py-3 bg-white dark:bg-white/5 border border-white/10 rounded-xl text-black dark:text-white placeholder-black/40 dark:placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all duration-300 resize-none"
                   ></textarea>
                 </div>
                 <button
                   type="submit"
                   className="w-full px-6 py-3 bg-linear-to-r from-primary/10 to-primary text-white font-medium rounded-xl hover:shadow-2xl hover:shadow-primary/30 transition-all duration-300 flex items-center justify-center gap-2 group"
                 >
-                  <span>Send Message</span>
-                  <Send className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300"></Send>
+                  <span className="text-black/70 dark:text-white/80 hover:text-black dark:hover:text-white">Send Message</span>
+                  <Send className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300 text-black dark:text-white"></Send>
                 </button>
 
                 {status.message && (
@@ -190,26 +190,26 @@ const Contact = () => {
           <FadeIn delay={200}>
             <div className="space-y-8">
               <div>
-                <h3 className="text-2xl font-semibold text-white mb-4">
+                <h3 className="text-2xl font-semibold text-black dark:text-white mb-4">
                   Let's Connect
                 </h3>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-black/70 dark:text-white/60 leading-relaxed">
                   I'm always open to discussing new projects, creative ideas, or
                   opportunities to be part of your vision. Feel free to reach
                   out!
                 </p>
               </div>
               <div className="space-y-4">
-                <div className="group relative bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300">
+                <div className="group relative bg-primary/5 dark:bg-white/5 border border-primary/10 dark:border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300">
                   <div className="flex items-start gap-4">
-                    <div className="p-3 bg-linear-to-br from-primary/20 to-primary/20 border border-primary/30 rounded-xl">
-                      <Mail className="w-6 h-6 text-primary"></Mail>
+                    <div className="p-3 bg-white dark:bg-primary/20 border border-primary/30 rounded-xl">
+                      <Mail className="w-6 h-6 text-black dark:text-primary"></Mail>
                     </div>
                     <div className="flex-1">
-                      <p className="text-sm text-white/60 mb-1">Email</p>
+                      <p className="text-sm text-black/70 dark:text-white/60 mb-1">Email</p>
                       <a
                         href={`mailto: ${PERSONAL_INFO.email}`}
-                        className="text-white hover:text-[#A8FF8D] transition-colors font-medium"
+                        className="text-black/70  dark:text-white hover:text-black dark:hover:text-primary transition-colors font-medium"
                       >
                         {PERSONAL_INFO.email}
                       </a>
@@ -217,14 +217,14 @@ const Contact = () => {
                   </div>
                   <div className="absolute inset-0 bg-linear-to-br from-primary/0 to-primary/0 group-hover:from-primary/5 group-hover:to-primary/5 rounded-2xl transition-all duration-300 pointer-events-none"></div>
                 </div>
-                <div className="group relative bg-white/5 border border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300">
+                <div className="group relative bg-primary/5 dark:bg-white/5 border border-primary/10 dark:border-white/10 rounded-2xl p-6 hover:border-primary/30 transition-all duration-300">
                   <div className="flex items-start gap-4">
-                    <div className="p-3 bg-linear-to-br from-primary/20 to-primary/20 border border-primary/30 rounded-xl">
-                      <MapPin className="w-6 h-6 text-primary"></MapPin>
+                    <div className="p-3 bg-white dark:bg-primary/20 border border-primary/30 rounded-xl">
+                      <MapPin className="w-6 h-6 text-black dark:text-primary"></MapPin>
                     </div>
                     <div className="flex-1">
-                      <p className="text-sm text-white/60 mb-1">Location</p>
-                      <p className="text-white font-medium">
+                      <p className="text-sm text-black/70 dark:text-white/60 mb-1">Location</p>
+                      <p className="text-black/70 dark:text-white font-medium">
                         {PERSONAL_INFO.location}
                       </p>
                     </div>
@@ -233,7 +233,7 @@ const Contact = () => {
               </div>
             </div>
             <div className="mt-5">
-              <p className="text-sm text-white/60 mb-4">Connetc with Me</p>
+              <p className="text-sm text-black/70 dark:text-white/60 mb-4">Connetc with Me</p>
               <div className="flex gap-4">
                 {Object.entries(SOCIAL_LINKS).map(([platform, url]) => {
                   const Icon = socialIcons[platform];
@@ -243,9 +243,9 @@ const Contact = () => {
                       href={url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="p-4 bg-white/5 rounded-xl border border-white/10 hover:bg-white/10 hover:border-primary/50 hover:scale-110 transition-all duration-300 group"
+                      className="p-4 bg-primary/5 dark:bg-white/5 rounded-xl border border-white/10 hover:bg-primary/10 dark:hover:bg-white/10 hover:border-primary/50 hover:scale-110 transition-all duration-300 group"
                     >
-                      <Icon className="w-6 h-6 text-white/60 group-hover:text-primary transition-colors"></Icon>
+                      <Icon className="w-6 h-6 text-black/70 dark:text-white/60 group-hover:text-black dark:group-hover:text-primary transition-colors"></Icon>
                     </a>
                   ) : null;
                 })}
