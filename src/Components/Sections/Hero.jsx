@@ -23,19 +23,19 @@ const Hero = () => {
           <div className="text-left">
             <FadeIn delay={0}>
               <div className="inline-flex items-center gap-2.5 px-4.5 py-2.75 mb-8 bg-linear-to-r from-primary/10 via-primary/15 to-primary/20 border border-primary/20 rounded-full">
-                <Star className="w-4 h-4 text-white fill-white"></Star>
-                <span className="text-xs md:text-sm text-white tracking-[1.2px]">
+                <Star className="w-4 h-4 text-primary dark:text-white fill-primary dark:fill-white"></Star>
+                <span className="text-xs md:text-sm text-black dark:text-white tracking-[1.2px]">
                   {PERSONAL_INFO.title} | Based in {PERSONAL_INFO.location}
                 </span>
               </div>
             </FadeIn>
             <FadeIn delay={100}>
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-normal text-white mb-6 leading-tight">
+              <h1 className="text-3xl md:text-4xl lg:text-5xl font-normal text-black dark:text-white mb-6 leading-tight">
                 Full Stack Developer
               </h1>
             </FadeIn>
             <FadeIn delay={200}>
-              <p className="text-lg text-white/70 max-w-137.5 mb-8">
+              <p className="text-lg text-black/70 dark:text-white/70 max-w-137.5 mb-8">
                 Building Modern, Scalable Web Applications with React,
                 JavaScript and Cutting-edge Technologies. Transforming ideas
                 into Exceptional digital Experience.
@@ -46,7 +46,7 @@ const Hero = () => {
                 onClick={() => scrollToSection("contact")}
                 className="inline-flex gap-0 items-center mb-12 group"
               >
-                <div className="relative z-10 bg-white text-[#212121] rounded-[17px] px-6.5 py-3.25 text-base font-medium border border-white hover:bg-white/90 transition-all duration-300">
+                <div className="relative z-10 bg-primary dark:bg-white text-[#212121] rounded-[17px] px-6.5 py-3.25 text-base font-medium border border-white hover:bg-white/90 transition-all duration-300">
                   Get in Touch
                 </div>
               </button>
@@ -56,12 +56,12 @@ const Hero = () => {
                 {ABOUT_STATS.map((stat, index) => (
                   <div
                     key={index}
-                    className="text-left border-r border-white/50 pr-10  last:border-r-0"
+                    className="text-left border-r border-primary/80 dark:border-white/50 pr-10  last:border-r-0"
                   >
                     <div className="text-2xl font-normal text-primary mb-2 font-mono">
                       {stat.value}
                     </div>
-                    <p className="text-sm text-white leading-snug">
+                    <p className="text-sm text-black/70 dark:text-white leading-snug">
                       {stat.label}
                     </p>
                   </div>
