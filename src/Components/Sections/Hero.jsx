@@ -46,7 +46,7 @@ const Hero = () => {
                 onClick={() => scrollToSection("contact")}
                 className="inline-flex gap-0 items-center mb-12 group"
               >
-                <div className="relative z-10 bg-primary/30 dark:bg-white text-[#212121] rounded-[17px] px-6.5 py-3.25 text-base font-medium border border-primary dark:border-white hover:bg-primary/50 dark:hover:bg-white/90 transition-all duration-300">
+                <div className="relative z-10 bg-primary/30 dark:bg-white text-[#212121] rounded-[17px] px-6.5 py-3.25 text-xl font-medium border border-primary dark:border-white hover:bg-primary/50 dark:hover:bg-white/90 transition-all duration-300">
                   Get in Touch
                 </div>
               </button>

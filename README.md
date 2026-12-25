@@ -2,7 +2,7 @@
 
 Welcome to my personal developer portfolio! This website showcases my skills, technical expertise, and journey as a Full Stack Developer.
 
-🌐 **Live Website:** https://full-stack-developer-portfolio-chi.vercel.app/
+🌐 **Live Website:** https://harunur-rosid-portfolio.vercel.app/
 
 ## 🚀 Technologies Used
 

@@ -43,7 +43,7 @@ const About = () => {
                     {PERSONAL_INFO.bio.map((paragraph, idx) => (
                       <p
                         key={idx}
-                        className="text-base text-black/70 dark:text-white/70 leading-relaxed"
+                        className="text-xl text-black/70 dark:text-white/70 leading-relaxed"
                       >
                         {paragraph}
                       </p>
@@ -69,7 +69,7 @@ const About = () => {
               <FadeIn delay={400}>
                 <button
                   onClick={() => window.open(PERSONAL_INFO.resume, "_blank")}
-                  className="inline-flex items-center gap-3 bg-primary dark:bg-white hover:bg-primary/80 dark:hover:bg-white/90 text-black rounded-full px-8 py-4 text-base font-medium transition-all duration-300 w-fit group"
+                  className="inline-flex items-center gap-3 bg-primary dark:bg-white hover:bg-primary/80 dark:hover:bg-white/90 text-black rounded-full px-8 py-4 text-xl font-medium transition-all duration-300 w-fit group"
                 >
                   <Download className="w-5 h-5 group-hover:translate-y-0.5 transition-transform duration-300"></Download>
                   Download Resume
@@ -106,7 +106,7 @@ const About = () => {
                     <div className="p-3 bg-primary/10 rounded-xl w-fit mb-4">
                       <Sparkles className="w-5 h-5 text-black dark:text-primary"></Sparkles>
                     </div>
-                    <h3 className="text-base font-semibold text-black dark:text-white mb-2">
+                    <h3 className="text-xl font-semibold text-black dark:text-white mb-2">
                       Clean Code
                     </h3>
                     <p className="text-sm text-black/70 dark:text-white/70 leading-relaxed">
@@ -121,7 +121,7 @@ const About = () => {
                     <div className="p-3 bg-primary/10 rounded-xl w-fit mb-4">
                       <Download className="w-5 h-5 text-black dark:text-primary"></Download>
                     </div>
-                    <h3 className="text-base font-semibold text-black dark:text-white mb-2">
+                    <h3 className="text-xl font-semibold text-black dark:text-white mb-2">
                       Performance
                     </h3>
                     <p className="text-sm text-black/70 dark:text-white/70 leading-relaxed">
